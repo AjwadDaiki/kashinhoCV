@@ -3,267 +3,324 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kylian Marinho Pereira — Candidature BUT MMI</title>
-  <meta name="description" content="Portfolio de Kylian Marinho Pereira — Du commerce digital au multimédia, une réorientation naturelle vers le BUT MMI." />
+  <title>Kylian Marinho Pereira — CV</title>
+  <meta name="description" content="CV en ligne de Kylian Marinho Pereira." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-  <!-- Navigation -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo">K.MP</a>
-      <div class="nav-links">
-        <a href="#parcours">Parcours</a>
-        <a href="#experiences">Expériences</a>
-        <a href="#competences">Compétences</a>
-        <a href="#motivation">Pourquoi MMI</a>
-        <a href="#contact">Contact</a>
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+
+  <!-- HUD Top bar -->
+  <nav class="hud-nav" id="nav">
+    <div class="hud-nav-inner">
+      <div class="hud-logo">
+        <span class="hud-logo-bracket">[</span>
+        <span class="hud-logo-text">KMP</span>
+        <span class="hud-logo-bracket">]</span>
       </div>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <div class="hud-menu" id="hud-menu">
+        <a href="#title-screen" class="hud-menu-item active" data-index="00">Accueil</a>
+        <a href="#apropos" class="hud-menu-item" data-index="01">Profil</a>
+        <a href="#parcours" class="hud-menu-item" data-index="02">Formation</a>
+        <a href="#quests" class="hud-menu-item" data-index="03">Missions</a>
+        <a href="#stats" class="hud-menu-item" data-index="04">Stats</a>
+        <a href="#contact" class="hud-menu-item" data-index="05">Contact</a>
+      </div>
+      <button class="hud-toggle" id="hud-toggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <div class="hero-bg">
-      <div class="hero-gradient"></div>
-      <div class="hero-particles" id="particles"></div>
-    </div>
-    <div class="hero-content">
-      <p class="hero-tag reveal">Candidature BUT MMI</p>
-      <h1 class="hero-title">
-        <span class="reveal">Kylian</span>
-        <span class="reveal hero-title-accent">Marinho Pereira</span>
-      </h1>
-      <p class="hero-subtitle reveal">
-        Du <strong>commerce digital</strong> au <strong>multimédia</strong> — une évolution naturelle portée par la passion du numérique.
-      </p>
-      <div class="hero-cta reveal">
-        <a href="#motivation" class="btn btn-primary">Découvrir mon projet</a>
-        <a href="#contact" class="btn btn-outline">Me contacter</a>
+  <!-- TITLE SCREEN -->
+  <section class="title-screen" id="title-screen">
+    <div class="title-screen-content">
+      <div class="title-glitch reveal" data-text="Kylian">Kylian</div>
+      <div class="title-glitch title-glitch-accent reveal" data-text="Marinho Pereira">Marinho Pereira</div>
+      <div class="title-class reveal">
+        <span class="title-class-line"></span>
+        <span>Commercial &bull; Digital &bull; Multimédia</span>
+        <span class="title-class-line"></span>
+      </div>
+      <div class="title-prompt reveal">
+        <a href="#apropos" class="press-start">
+          <span class="press-start-text">Appuyer pour commencer</span>
+          <span class="press-start-cursor">_</span>
+        </a>
       </div>
     </div>
-    <div class="scroll-indicator reveal">
-      <div class="scroll-mouse">
-        <div class="scroll-dot"></div>
-      </div>
-      <span>Scroll</span>
+    <div class="title-screen-hud">
+      <div class="hud-corner hud-corner-tl"></div>
+      <div class="hud-corner hud-corner-tr"></div>
+      <div class="hud-corner hud-corner-bl"></div>
+      <div class="hud-corner hud-corner-br"></div>
     </div>
   </section>
 
-  <!-- Pourquoi MMI — Section narrative -->
-  <section class="section section-dark" id="motivation">
+  <!-- PROFIL / À PROPOS -->
+  <section class="section" id="apropos">
     <div class="container">
-      <h2 class="section-title reveal">
-        <span class="section-number">01</span>
-        Pourquoi le BUT MMI&nbsp;?
-      </h2>
-      <div class="motivation-grid">
-        <div class="motivation-card reveal">
-          <div class="motivation-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-          </div>
-          <h3>Le digital, déjà au centre</h3>
-          <p>Mon BTS NDRC m'a formé à la <strong>digitalisation de la relation client</strong>. J'ai utilisé WordPress, PrestaShop et des outils CRM au quotidien. Le numérique n'est pas une découverte, c'est déjà mon terrain.</p>
-        </div>
-        <div class="motivation-card reveal">
-          <div class="motivation-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0022 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-          </div>
-          <h3>Aller plus loin</h3>
-          <p>Je veux passer de <strong>l'utilisateur</strong> au <strong>créateur</strong>. Concevoir des sites, des interfaces, du contenu multimédia. Le BUT MMI me donne les compétences techniques et créatives pour y arriver.</p>
-        </div>
-        <div class="motivation-card reveal">
-          <div class="motivation-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-          </div>
-          <h3>Un atout unique</h3>
-          <p>Mon expérience commerciale est un <strong>avantage concurrentiel</strong>. Comprendre le client, savoir vendre un projet, négocier — des soft skills rares dans le multimédia et essentielles en entreprise.</p>
-        </div>
+      <div class="section-header reveal">
+        <span class="section-id">// 01</span>
+        <h2 class="section-title">Profil du joueur</h2>
       </div>
-      <div class="motivation-quote reveal">
-        <blockquote>
-          &laquo;&nbsp;Ce site en est la preuve : je suis déjà en train de créer.&nbsp;&raquo;
-        </blockquote>
+      <div class="profile-panel reveal">
+        <div class="panel-border"></div>
+        <div class="profile-content">
+          <div class="profile-info">
+            <div class="profile-field">
+              <span class="field-label">Nom</span>
+              <span class="field-value">Kylian Marinho Pereira</span>
+            </div>
+            <div class="profile-field">
+              <span class="field-label">Localisation</span>
+              <span class="field-value">Rumilly, 74150</span>
+            </div>
+            <div class="profile-field">
+              <span class="field-label">Classe</span>
+              <span class="field-value">Commercial Digital</span>
+            </div>
+            <div class="profile-field">
+              <span class="field-label">Niveau</span>
+              <span class="field-value">BTS NDRC (Bac+2)</span>
+            </div>
+          </div>
+          <div class="profile-bio">
+            <p class="terminal-text">Titulaire d'un <strong>BTS NDRC</strong> obtenu en alternance. Expérience solide en <strong>prospection</strong>, <strong>négociation</strong> et <strong>relation client</strong>. Compétences digitales développées au quotidien : <strong>WordPress</strong>, <strong>PrestaShop</strong>, <strong>CRM</strong>.</p>
+            <p class="terminal-text">Curieux et autonome, passionné par la <strong>création web</strong>, le <strong>design</strong> et le <strong>multimédia</strong>. En quête de nouveaux défis à la croisée du <strong>commerce</strong> et du <strong>digital</strong>.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Parcours / Formations -->
-  <section class="section" id="parcours">
+  <!-- FORMATION -->
+  <section class="section section-alt" id="parcours">
     <div class="container">
-      <h2 class="section-title reveal">
-        <span class="section-number">02</span>
-        Formation
-      </h2>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-date">2023 — 2025</div>
-          <div class="timeline-content">
+      <div class="section-header reveal">
+        <span class="section-id">// 02</span>
+        <h2 class="section-title">Arbre de compétences</h2>
+      </div>
+      <div class="skill-tree">
+        <div class="skill-tree-node reveal">
+          <div class="node-connector"></div>
+          <div class="node-dot"></div>
+          <div class="node-card">
+            <div class="node-date">2023 — 2025</div>
             <h3>BTS Négociation et Digitalisation de la Relation Client</h3>
-            <p class="timeline-place">En alternance</p>
-            <p>Formation axée sur la relation client, la prospection et surtout la <strong>digitalisation</strong> — le pont vers le multimédia.</p>
+            <p class="node-place">En alternance chez DLM Location</p>
+            <p class="node-desc">Prospection, négociation, fidélisation. Volet digitalisation : CRM, contenus web, présence en ligne.</p>
+            <div class="node-xp">+2500 XP</div>
           </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-date">2020 — 2023</div>
-          <div class="timeline-content">
+        <div class="skill-tree-node reveal">
+          <div class="node-connector"></div>
+          <div class="node-dot"></div>
+          <div class="node-card">
+            <div class="node-date">2020 — 2023</div>
             <h3>Baccalauréat Commerce option Vente</h3>
-            <p class="timeline-place">Lycée Demotz de la Salle, Rumilly</p>
-            <p>Obtenu <strong>avec mention</strong>. Premières bases solides en commerce et relation client.</p>
+            <p class="node-place">Lycée Demotz de la Salle, Rumilly</p>
+            <p class="node-desc">Obtenu <strong>avec mention</strong>. Fondamentaux du commerce, vente en magasin et relation client.</p>
+            <div class="node-xp">+1500 XP</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Expériences -->
-  <section class="section section-dark" id="experiences">
+  <!-- MISSIONS / EXPÉRIENCES -->
+  <section class="section" id="quests">
     <div class="container">
-      <h2 class="section-title reveal">
-        <span class="section-number">03</span>
-        Expériences
-      </h2>
-      <div class="exp-grid">
-        <article class="exp-card reveal">
-          <div class="exp-card-header">
-            <span class="exp-date">Déc. 2025</span>
-            <span class="exp-type">Logistique</span>
-          </div>
-          <h3>Colis Privé</h3>
-          <p class="exp-role">Livreur</p>
-          <p>Gestion autonome des tournées, sens de l'organisation et du service client.</p>
-        </article>
-        <article class="exp-card reveal">
-          <div class="exp-card-header">
-            <span class="exp-date">Sept. — Nov. 2025</span>
-            <span class="exp-type">Vente</span>
-          </div>
-          <h3>Seb Destockage</h3>
-          <p class="exp-role">Vendeur</p>
-          <ul>
-            <li>Mise en rayon</li>
-            <li>Conseil client</li>
-          </ul>
-        </article>
-        <article class="exp-card reveal">
-          <div class="exp-card-header">
-            <span class="exp-date">Août 2023 — Juil. 2025</span>
-            <span class="exp-type">Alternance</span>
-          </div>
-          <h3>DLM Location</h3>
-          <p class="exp-role">Alternant Commercial</p>
-          <ul>
-            <li>Prospection commerciale, relance client</li>
-            <li>Vente et négociation</li>
-            <li>Gestion de la relation client</li>
-            <li>Réception de véhicules</li>
-          </ul>
-        </article>
-        <article class="exp-card reveal">
-          <div class="exp-card-header">
-            <span class="exp-date">Mai 2021</span>
-            <span class="exp-type">Vente</span>
-          </div>
-          <h3>Bureau Vallée</h3>
-          <p class="exp-role">Vendeur en magasin</p>
-          <ul>
-            <li>Accueil et conseil client</li>
-            <li>Mise en rayon, étiquetage</li>
-          </ul>
-        </article>
+      <div class="section-header reveal">
+        <span class="section-id">// 03</span>
+        <h2 class="section-title">Missions complétées</h2>
       </div>
-    </div>
-  </section>
-
-  <!-- Compétences -->
-  <section class="section" id="competences">
-    <div class="container">
-      <h2 class="section-title reveal">
-        <span class="section-number">04</span>
-        Compétences
-      </h2>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>Digital & Tech</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">WordPress</span>
-            <span class="skill-tag">PrestaShop</span>
-            <span class="skill-tag">Suite Microsoft</span>
-            <span class="skill-tag">CRM</span>
+      <div class="quest-log">
+        <div class="quest-item reveal">
+          <div class="quest-status">
+            <div class="quest-check">&check;</div>
+          </div>
+          <div class="quest-content">
+            <div class="quest-header">
+              <h3>Colis Privé</h3>
+              <span class="quest-date">Déc. 2025</span>
+            </div>
+            <p class="quest-role">Livreur</p>
+            <ul class="quest-objectives">
+              <li><span class="obj-check">[x]</span> Gestion autonome des tournées de livraison</li>
+              <li><span class="obj-check">[x]</span> Organisation et planification des itinéraires</li>
+              <li><span class="obj-check">[x]</span> Contact direct avec les clients</li>
+            </ul>
           </div>
         </div>
-        <div class="skill-group reveal">
-          <h3>Commerce</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Prospection</span>
-            <span class="skill-tag">Négociation</span>
-            <span class="skill-tag">Relation client</span>
-            <span class="skill-tag">Vente</span>
+        <div class="quest-item reveal">
+          <div class="quest-status">
+            <div class="quest-check">&check;</div>
+          </div>
+          <div class="quest-content">
+            <div class="quest-header">
+              <h3>Seb Destockage</h3>
+              <span class="quest-date">Sept. — Nov. 2025</span>
+            </div>
+            <p class="quest-role">Vendeur</p>
+            <ul class="quest-objectives">
+              <li><span class="obj-check">[x]</span> Conseil et accompagnement client</li>
+              <li><span class="obj-check">[x]</span> Mise en rayon et merchandising</li>
+              <li><span class="obj-check">[x]</span> Gestion des stocks</li>
+            </ul>
           </div>
         </div>
-        <div class="skill-group reveal">
-          <h3>Langues</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Français — natif</span>
-            <span class="skill-tag">Anglais — B1</span>
+        <div class="quest-item quest-main reveal">
+          <div class="quest-status">
+            <div class="quest-check quest-check-main">&starf;</div>
+          </div>
+          <div class="quest-content">
+            <div class="quest-header">
+              <h3>DLM Location</h3>
+              <span class="quest-date">Août 2023 — Juil. 2025</span>
+            </div>
+            <p class="quest-role">Alternant Commercial — Quête principale</p>
+            <ul class="quest-objectives">
+              <li><span class="obj-check">[x]</span> Prospection commerciale et relance client</li>
+              <li><span class="obj-check">[x]</span> Vente et négociation de contrats</li>
+              <li><span class="obj-check">[x]</span> Gestion et suivi relation client (CRM)</li>
+              <li><span class="obj-check">[x]</span> Réception et livraison de véhicules</li>
+              <li><span class="obj-check">[x]</span> Création de supports digitaux</li>
+            </ul>
           </div>
         </div>
-        <div class="skill-group reveal">
-          <h3>Autres</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Permis B</span>
-            <span class="skill-tag">Véhiculé</span>
+        <div class="quest-item reveal">
+          <div class="quest-status">
+            <div class="quest-check">&check;</div>
+          </div>
+          <div class="quest-content">
+            <div class="quest-header">
+              <h3>Bureau Vallée</h3>
+              <span class="quest-date">Mai 2021</span>
+            </div>
+            <p class="quest-role">Vendeur en magasin</p>
+            <ul class="quest-objectives">
+              <li><span class="obj-check">[x]</span> Accueil, conseil et orientation client</li>
+              <li><span class="obj-check">[x]</span> Mise en rayon et étiquetage</li>
+              <li><span class="obj-check">[x]</span> Encaissement et gestion de caisse</li>
+            </ul>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Centres d'intérêt -->
-  <section class="section section-accent" id="loisirs">
+  <!-- STATS / COMPÉTENCES -->
+  <section class="section section-alt" id="stats">
     <div class="container">
-      <div class="interests-row reveal">
-        <div class="interest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 000 20 14.5 14.5 0 000-20"/><path d="M2 12h20"/></svg>
-          <span>Football</span>
+      <div class="section-header reveal">
+        <span class="section-id">// 04</span>
+        <h2 class="section-title">Statistiques</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-group reveal">
+          <h3 class="stat-category">Digital & Tech</h3>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">WordPress</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">PrestaShop</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="65"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Suite Microsoft</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">CRM</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Réseaux sociaux</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="72"></div></div>
+          </div>
         </div>
-        <div class="interest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="12" x2="6.01" y2="12"/><line x1="10" y1="12" x2="18" y2="12"/></svg>
-          <span>Jeux vidéo</span>
+        <div class="stat-group reveal">
+          <h3 class="stat-category">Commerce</h3>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Prospection</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Négociation</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Relation client</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Fidélisation</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="78"></div></div>
+          </div>
         </div>
-        <div class="interest">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-          <span>Anime</span>
+        <div class="stat-group reveal">
+          <h3 class="stat-category">Langues</h3>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Français</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="100"></div></div>
+          </div>
+          <div class="stat-bar-item">
+            <div class="stat-bar-label">Anglais (B1)</div>
+            <div class="stat-bar"><div class="stat-bar-fill" data-width="50"></div></div>
+          </div>
         </div>
+        <div class="stat-group reveal">
+          <h3 class="stat-category">Traits passifs</h3>
+          <div class="passive-traits">
+            <span class="trait">Autonome</span>
+            <span class="trait">Organisé</span>
+            <span class="trait">Sens du contact</span>
+            <span class="trait">Permis B</span>
+            <span class="trait">Véhiculé</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loisirs -->
+      <div class="hobbies-bar reveal">
+        <span class="hobbies-label">Loisirs :</span>
+        <span class="hobby">Football</span>
+        <span class="hobby-sep">/</span>
+        <span class="hobby">Jeux vidéo</span>
+        <span class="hobby-sep">/</span>
+        <span class="hobby">Anime</span>
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section class="section section-dark" id="contact">
+  <!-- CONTACT -->
+  <section class="section" id="contact">
     <div class="container">
-      <h2 class="section-title reveal">
-        <span class="section-number">05</span>
-        Contact
-      </h2>
-      <div class="contact-grid reveal">
-        <a href="tel:+33652498674" class="contact-card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
-          <span>06 52 49 86 74</span>
-        </a>
-        <a href="mailto:kylian.ma74@icloud.com" class="contact-card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          <span>kylian.ma74@icloud.com</span>
-        </a>
-        <div class="contact-card">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span>Rumilly, 74150</span>
+      <div class="section-header reveal">
+        <span class="section-id">// 05</span>
+        <h2 class="section-title">Envoyer un message</h2>
+      </div>
+      <div class="contact-terminal reveal">
+        <div class="terminal-bar">
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <span class="terminal-title">contact.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="terminal-prompt">$</span> echo $TELEPHONE</p>
+          <p class="terminal-output"><a href="tel:+33652498674">06 52 49 86 74</a></p>
+          <p><span class="terminal-prompt">$</span> echo $EMAIL</p>
+          <p class="terminal-output"><a href="mailto:kylian.ma74@icloud.com">kylian.ma74@icloud.com</a></p>
+          <p><span class="terminal-prompt">$</span> echo $LOCALISATION</p>
+          <p class="terminal-output">Rumilly, 74150</p>
+          <p><span class="terminal-prompt">$</span> <span class="terminal-cursor">_</span></p>
         </div>
       </div>
     </div>
@@ -271,7 +328,7 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <p>Kylian Marinho Pereira — Candidature BUT MMI 2026</p>
+    <p>[ Kylian Marinho Pereira — 2026 ]</p>
   </footer>
 
   <script type="module" src="/main.js"></script>

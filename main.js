@@ -8,25 +8,39 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+  { threshold: 0.15, rootMargin: '0px 0px -30px 0px' }
 );
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-// ===== Nav scroll effect =====
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 50);
-});
+// ===== Stat bars animation =====
+const barObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const bars = entry.target.querySelectorAll('.stat-bar-fill');
+        bars.forEach((bar, i) => {
+          const width = bar.getAttribute('data-width');
+          bar.style.setProperty('--target-width', width + '%');
+          setTimeout(() => bar.classList.add('animated'), i * 120);
+        });
+        barObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+document.querySelectorAll('.stat-group').forEach((g) => barObserver.observe(g));
 
 // ===== Mobile nav toggle =====
-const navToggle = document.getElementById('nav-toggle');
-const navLinks = document.querySelector('.nav-links');
+const hudToggle = document.getElementById('hud-toggle');
+const hudMenu = document.getElementById('hud-menu');
 
-navToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  const spans = navToggle.querySelectorAll('span');
-  if (navLinks.classList.contains('open')) {
+hudToggle.addEventListener('click', () => {
+  hudMenu.classList.toggle('open');
+  const spans = hudToggle.querySelectorAll('span');
+  if (hudMenu.classList.contains('open')) {
     spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
     spans[1].style.opacity = '0';
     spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
@@ -37,31 +51,37 @@ navToggle.addEventListener('click', () => {
   }
 });
 
-navLinks.querySelectorAll('a').forEach((link) => {
+hudMenu.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    const spans = navToggle.querySelectorAll('span');
+    hudMenu.classList.remove('open');
+    const spans = hudToggle.querySelectorAll('span');
     spans[0].style.transform = '';
     spans[1].style.opacity = '';
     spans[2].style.transform = '';
   });
 });
 
-// ===== Particles =====
-const particlesContainer = document.getElementById('particles');
-for (let i = 0; i < 30; i++) {
-  const p = document.createElement('div');
-  p.className = 'particle';
-  p.style.left = Math.random() * 100 + '%';
-  p.style.top = Math.random() * 100 + '%';
-  p.style.animationDelay = Math.random() * 6 + 's';
-  p.style.animationDuration = 4 + Math.random() * 4 + 's';
-  p.style.width = 1 + Math.random() * 2 + 'px';
-  p.style.height = p.style.width;
-  particlesContainer.appendChild(p);
-}
+// ===== Active nav tracking =====
+const sections = document.querySelectorAll('section[id]');
+const menuItems = document.querySelectorAll('.hud-menu-item');
 
-// ===== Smooth scroll for anchor links =====
+const navObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        menuItems.forEach((item) => {
+          item.classList.toggle('active', item.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  },
+  { threshold: 0.3 }
+);
+
+sections.forEach((s) => navObserver.observe(s));
+
+// ===== Smooth scroll =====
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener('click', (e) => {
     e.preventDefault();
